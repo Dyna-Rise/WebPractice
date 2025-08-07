@@ -84,6 +84,11 @@
  }
 
  /* --- HTML要素のスタイル --- */
+h1,h2,h3{
+    padding: 2% 0;
+    margin-bottom:2%;
+}
+
  h1 {
      font-size: 3rem;
  }
@@ -91,7 +96,6 @@
  h2 {
      font-size: 2.2rem;
      border-bottom: 2px solid #ff6600;
-     padding-bottom: 10px;
  }
 
  p {
