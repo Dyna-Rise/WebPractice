@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global English Academy - 英語で世界を広げよう</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- header: サイトのヘッダー部分 -->
+    <header>
+        <div class="logo">
+            <!-- img: ロゴ画像 -->
+            <a href="#"><img src="images/logo.png" alt="Global English Academy ロゴ"></a>
+        </div>
+        <!-- nav, ul, li: ナビゲーションメニュー -->
+        <nav>
+            <ul>
+                <li><a href="#features">当塾の強み</a></li>
+                <li><a href="#courses">コース・料金</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main: ページの主要なコンテンツ -->
+    <main>
+        <div class="wrapper">
+            <!-- idを使ったセクション: ファーストビュー -->
+            <section id="main-visual" class="main-visual">
+                <!-- h1, p: 主要な見出しと段落 -->
+                <h1>あなたの世界を広げる、<span class="text-accent">本物の英語力</span>を。</h1>
+                <p>初心者からビジネスレベルまで、あなたの目標を全力でサポートします。</p>
+                <!-- a: クリックできるリンク（Call to Action） -->
+                <a href="#contact" class="cta-button">まずは無料カウンセリングから</a>
+            </section>
+
+            <!-- classを使ったセクション: 塾の強み -->
+            <section id="features" class="container">
+                <!-- h2: セクションの見出し -->
+                <h2>Global English Academyの3つの強み</h2>
+                <!-- div, display:grid を使用したレイアウト -->
+                <div class="features">
+                    <div class="feature-item">
+                        <h3>経験豊富なネイティブ講師</h3>
+                        <img src="images/teachers.png" alt="ネイティブ講師">
+                        <!-- h3: 小見出し -->
+                        <p>質の高いレッスンで、自然な発音と表現力が身につきます。</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>オーダーメイドの学習プラン</h3>
+                        <img src="images/student.png" alt="個別プラン">
+                        <p>一人ひとりのレベルと目標に合わせた最適なカリキュラムを作成します。</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>自由な受講スケジュール</h3>
+                        <img src="images/schedule.png" alt="柔軟なスケジュール">
+                        <!-- h4, h5, h6: さらに小さい見出し -->
+                        <p>あなたのライフスタイルに合わせて、無理なく学習を続けられます。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- セクション: コースと料金 -->
+            <section id="courses" class="container">
+                <h2>コース・料金</h2>
+                <!-- table: 料金表 -->
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>コース名</th>
+                            <th>対象レベル</th>
+                            <th>料金（月額・税込）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>日常英会話コース</td>
+                            <td>初心者〜中級者</td>
+                            <td>12,000円</td>
+                        </tr>
+                        <tr>
+                            <td>ビジネス英語コース</td>
+                            <td>中級者〜上級者</td>
+                            <td>18,000円</td>
+                        </tr>
+                        <tr>
+                            <td>TOEIC対策コース</td>
+                            <td>全レベル対応</td>
+                            <td>15,000円</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- セクション: 受講の流れ -->
+            <section id="flow" class="container">
+                <h2>受講開始までの流れ</h2>
+                <!-- ol, li: 番号付きリスト -->
+                <ol class="flow-list">
+                    <li>お問い合わせフォームから無料カウンセリングを予約</li>
+                    <li>日本人カウンセラーによるレベルチェックと目標設定</li>
+                    <li>学習プランのご提案とお申し込み</li>
+                    <li>講師との初回レッスン開始</li>
+                </ol>
+            </section>
+
+            <!-- セクション: お問い合わせフォーム -->
+            <section id="contact" class="container">
+                <h2>お問い合わせ・無料カウンセリング</h2>
+                <p>ご質問やご相談、無料カウンセリングのご予約はこちらからお気軽にどうぞ。</p>
+                <!-- form: 入力フォーム -->
+                <form action="#" method="post" class="contact-form">
+                    <div>
+                        <label for="name">お名前:</label>
+                        <input type="text" id="name" name="user_name">
+                    </div>
+                    <div>
+                        <label for="email">メールアドレス:</label>
+                        <input type="email" id="email" name="user_email">
+                    </div>
+                    <div>
+                        <label for="message">お問い合わせ内容:</label>
+                        <textarea id="message" name="user_message"></textarea>
+                    </div>
+                    <input type="submit" value="送信する">
+                </form>
+            </section>
+
+            <section>
+                <div class="gallery">
+                    <img src="images/gal1.png" alt="ギャラリー1">
+                    <img src="images/gal2.png" alt="ギャラリー1">
+                    <img src="images/gal3.png" alt="ギャラリー1">
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- footer: サイトのフッター部分 -->
+    <footer>
+        <!-- ul, li: コピーライト下のリスト -->
+        <ul>
+            <li><a href="#">プライバシーポリシー</a></li>
+            <li><a href="#">会社概要</a></li>
+        </ul>
+        <!-- p: コピーライト表記 -->
+        <p>&copy; 2025 Global English Academy. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
